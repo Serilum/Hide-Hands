@@ -1,7 +1,7 @@
 package com.serilum.hidehands;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.hidehands.neoforge.config.IntegrateNeoForgeConfig;
 import com.serilum.hidehands.neoforge.events.NeoForgeHandEvent;
 import com.serilum.hidehands.util.Reference;

@@ -1,6 +1,6 @@
 package com.serilum.hidehands.config;
 
-import com.natamus.collective.config.DuskConfig;
+import com.serilum.collective.config.DuskConfig;
 import com.serilum.hidehands.util.Reference;
 
 import java.util.Arrays;

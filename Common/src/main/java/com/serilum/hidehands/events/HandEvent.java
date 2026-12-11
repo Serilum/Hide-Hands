@@ -1,6 +1,6 @@
 package com.serilum.hidehands.events;
 
-import com.natamus.collective.functions.ConfigFunctions;
+import com.serilum.collective.functions.ConfigFunctions;
 import com.mojang.blaze3d.vertex.PoseStack;
 import com.serilum.hidehands.config.ConfigHandler;
 import net.minecraft.client.Minecraft;

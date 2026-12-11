@@ -1,12 +1,12 @@
 package com.serilum.hidehands;
 
 import com.mojang.blaze3d.vertex.PoseStack;
-import com.natamus.collective.fabric.callbacks.CollectiveRenderEvents;
+import com.serilum.collective.fabric.callbacks.CollectiveRenderEvents;
 import com.serilum.hidehands.events.HandEvent;
 
 import net.fabricmc.api.ClientModInitializer;
 import com.serilum.hidehands.util.Reference;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.ShouldLoadCheck;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.item.ItemStack;
 
