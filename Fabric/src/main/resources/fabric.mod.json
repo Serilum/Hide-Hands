@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "hidehands",
-  "version": "4.8",
+  "version": "4.9",
 
   "name": "Hide Hands",
   "description": "Hide your offhand and/or mainhand, always or while holding specific items.",
@@ -15,7 +15,7 @@
   "license": "All Rights Reserved",
   "icon": "icon.png",
 
-  "environment": "*",
+  "environment": "client",
   "entrypoints": { "main": [ "com.serilum.hidehands.ModFabric" ], "client": [ "com.serilum.hidehands.ModFabricClient" ], "modmenu": [ "com.serilum.hidehands.fabric.config.IntegrateModMenu" ] },
 
   "depends": {
@@ -23,7 +23,7 @@
     "fabric": "*",
     "minecraft": ">=1.20",
     "java": ">=17",
-    "collective": ">=8.57"
+    "collective": ">=9.11"
   },
 
   "custom": {
@@ -41,10 +41,10 @@
 	  "If you would like to contribute too, check out https://serilum.com/donate",
 	  " ",
 	  "Membership sponsors:",
-	  " AnyankaT",
 	  " aternosorg",
 	  " Cherriesaurus",
 	  " Linda Jansen",
+	  " losivart",
 	  " MWS",
 	  " Tyler Behl"
   ]
